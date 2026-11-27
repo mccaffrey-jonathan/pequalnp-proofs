@@ -53,6 +53,29 @@ output is the last gate. See search2/REDUCTION.md and audit/AUDIT.md section 3.
   - Re-runs reproduce the logged node counts for Case B, for the 7,635-class pass, for one of the
     11 workers of the 35,886-set pass, and for the 6-input enumeration.
 
+## What is Lean-checked and what rests on the search
+
+- **Lean-checked** (fork branch `crown-3n-plus-2`, file `Helpers/CrownComposed.lean`, not merged):
+  Star(crown_n) ≥ 3n + 2 for n ≥ 7 (`crown_lower_3n2`), Star(crown_6) = 19 and Star(crown_7) = 23
+  (`repSize_crown6`, `repSize_crown7`), `th2_extend`, and `crown_iff_th2`.
+- **Search only** (this folder): M(8) = 19, and everything derived from it here: Star(crown_8) = 27,
+  Star(crown_n) ≥ 3n + 3 for n ≥ 8, M(9) = 21, Star(crown_9) = 30, and M(10) ≥ 23.
+
+## Exact node counts of the deciding runs
+
+Totals summed from the per-worker summary lines of the run logs (logs not included).
+
+| run | workers | result | nodes |
+|---|---|---|---|
+| search1, case B (no pair collapses 5) | 10 | UNSAT on every worker | 280,404,902 |
+| search1, case A, all 35,886 value sets | 11 | UNSAT on every worker | 3,347,493,001 |
+| search1, case A, 7,635 class representatives | 11 | UNSAT on every worker | 619,139,666 |
+| search2, lifts of the 308,755 case-A classes of OPT(7) | 10 parts | UNSAT, 0 bases lift | 2,358,297,616 |
+| search2, lifts of the 1,878 case-B classes of OPT(7) | 1 | UNSAT, 0 bases lift | 116,444,344 |
+| search2, total | | | 2,474,741,960 |
+
+SHA256SUMS in this folder lists the sha256 of every other file here.
+
 ## Notes on the write-ups
 
 - Internally, search1 was "betT", search2 "betT2", and the repo clone "bet1/repo".

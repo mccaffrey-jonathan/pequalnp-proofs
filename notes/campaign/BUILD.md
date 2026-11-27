@@ -346,4 +346,4 @@ The sha256 of every file in the package except this one, with paths relative to 
 | `b8d93ad1e319fb04902890b69dad342cd6ab7a35c119491c256bf24c728a5f2e` | `0069c06c446d11e8f95596f7b3cc3086535a6775` | `lean/PEqualNP/MetaComplexity/Helpers/SpecialRow.lean` |
 | `15aebf1653962727c85420c925afd5b238c665ba03f502a4347d16111944ca6f` | `c7ee8fc7a8710e0453cde8437202bca629ef0f31` | `lean/PEqualNP/ProofComplexity/Helpers/ResTwoPHP43.lean` |
 | `3f8aa3f58fcda74795243ba971790130b34a31f1b536ccdfc5e786fbdb81c8c4` | `c86da0fee773817e4fd8cc316f4132bb9c1b9ba9` | `lean/PEqualNP/Outside/L_meta_19456.lean` |
-| `ae564e7aefb1b31e36be0ee625e8f4b526e7afed165c24e13d46fdb5f60ef997` | `4d757f63c50ce6b328ab3e2f63a5b84bcd1e7753` | `notes/campaign/INDEX.md` |
+| `52d2014bd7eb1c6c72b7fd2237b6fb6bb04b966a4f1395b4deac0bc75f3480e4` | `60be15c774886aa0e8d991da002725484c9f4d31` | `notes/campaign/INDEX.md` |

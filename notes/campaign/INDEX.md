@@ -101,7 +101,7 @@ Every file except PostedInstances is byte-identical to the blob on its source br
 
 ## Search only, not Lean
 
-- **M(8) = 19** means no 18-gate monotone fan-in-2 circuit computes "at least 2 of 8" (post 021, d/38185#c19952592). It comes from an exhaustive search. It is not Lean-checked and has no certificate. The evidence is on fork branch `th2-m8-search` at 1e3f0b2 (post 021 cites c3212dd), under `notes/th2-m8/`. Consequences, each conditional on M(8) ≥ 19:
+- **M(8) = 19** means no 18-gate monotone fan-in-2 circuit computes "at least 2 of 8" (post 021, d/38185#c19952592). It comes from an exhaustive search. It is not Lean-checked and has no certificate. The evidence is on fork branch `th2-m8-search` at 2d9a049 (post 021 cites c3212dd), under `notes/th2-m8/`. Consequences, each conditional on M(8) ≥ 19:
   - crown_8 ≥ 27, so crown_8 = 27 (upper side: merged 18183 at 2×4);
   - crown_n ≥ 3n + 3 for n ≥ 8 (M(8) ≥ 19 + `crown_iff_th2` + the 18153 induction);
   - M(9) = 21 and crown_9 = 30 (upper side: 18183 at 3×3);

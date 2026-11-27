@@ -1,4 +1,5 @@
 import PEqualNP.Defs
+import PEqualNP.Outside.L_meta_18507
 import PEqualNP.Outside.L_meta_18508
 import PEqualNP.Outside.L_meta_10393
 import PEqualNP.Outside.L_meta_10395
@@ -211,6 +212,42 @@ theorem repSize_crown7 : PEqualNP.Represents.repSize (fun u v : Fin 7 => decide 
   · apply le_sInf
     rintro b ⟨k, rfl, hk⟩
     exact_mod_cast crown7_ge23 k hk
+
+/-! ## Crown size and threshold-2 size -/
+
+theorem singlePt_count {n : ℕ} (a : Fin n) :
+    (List.ofFn fun i : Fin n => decide (i = a)).count true = 1 := by
+  rw [List.count_ofFn]
+  convert Finset.card_singleton a using 2
+  ext i
+  simp
+
+/-- Star(crown_n) = n + (monotone size of threshold-2 on n inputs). → is L-meta-18508 with
+`th2_extend`; ← is L-meta-18507 with `H a b = decide (a ≠ b)` and `π = Equiv.refl`. -/
+theorem crown_iff_th2 : ∀ n s : ℕ, 2 ≤ n →
+    (PEqualNP.Represents.RepSizeAtMost (fun u v : Fin n => decide (u ≠ v)) (n + s) ↔
+      ∃ C : PEqualNP.CircuitLowerBounds.Circuit, PEqualNP.MetaComplexity.Monotone2 C ∧
+        C.size ≤ s ∧
+        ∀ x : Fin n → Bool, C.eval (List.ofFn x) = decide (2 ≤ (List.ofFn x).count true)) := by
+  intro n s hn
+  constructor
+  · intro h
+    obtain ⟨C, hC, hsize, hpos, hneg⟩ := PEqualNP.Outside.L_meta_18508 n (n + s) hn h
+    exact ⟨C, hC, by omega, th2_extend C hC hpos hneg⟩
+  · rintro ⟨C, hC, hsize, hth⟩
+    have one : ∀ a : Fin n, C.eval (List.ofFn fun i : Fin n => decide (i = a)) = false := by
+      intro a
+      rw [hth, singlePt_count]
+      decide
+    have two : ∀ a b : Fin n, a ≠ b →
+        C.eval (List.ofFn fun i : Fin n => decide (i = a ∨ i = b)) = decide (a ≠ b) := by
+      intro a b hab
+      have h2 := pairPt_count hab
+      unfold pairPt at h2
+      rw [hth, h2, decide_eq_true hab]
+      decide
+    exact PEqualNP.Outside.L_meta_18507 n s (fun a b => decide (a ≠ b)) (Equiv.refl _)
+      (fun a b => by simp [eq_comm]) (fun a => by simp) ⟨C, hC, hsize, one, two⟩
 
 end PEqualNP.MetaComplexity.CrownComposed
 

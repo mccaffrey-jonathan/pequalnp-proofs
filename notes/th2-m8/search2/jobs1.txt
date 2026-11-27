@@ -1,0 +1,86 @@
+B2b7 40 0 t14_z2 direct -n 7 -s 16 -M 0,0,1,4,7,10,13 -D 5 -fz -la -cap1 2 -cap 2:5 -cap 3:8 -split 6 -print 2
+B2b7 40 1 t14_z2 direct -n 7 -s 16 -M 0,0,1,4,7,10,13 -D 5 -fz -la -cap1 2 -cap 2:5 -cap 3:8 -split 6 -print 2
+B2b7 40 2 t14_z2 direct -n 7 -s 16 -M 0,0,1,4,7,10,13 -D 5 -fz -la -cap1 2 -cap 2:5 -cap 3:8 -split 6 -print 2
+B2b7 40 3 t14_z2 direct -n 7 -s 16 -M 0,0,1,4,7,10,13 -D 5 -fz -la -cap1 2 -cap 2:5 -cap 3:8 -split 6 -print 2
+B2b7 40 4 t14_z2 direct -n 7 -s 16 -M 0,0,1,4,7,10,13 -D 5 -fz -la -cap1 2 -cap 2:5 -cap 3:8 -split 6 -print 2
+B2b7 40 5 t14_z2 direct -n 7 -s 16 -M 0,0,1,4,7,10,13 -D 5 -fz -la -cap1 2 -cap 2:5 -cap 3:8 -split 6 -print 2
+B2b7 40 6 t14_z2 direct -n 7 -s 16 -M 0,0,1,4,7,10,13 -D 5 -fz -la -cap1 2 -cap 2:5 -cap 3:8 -split 6 -print 2
+B2b7 40 7 t14_z2 direct -n 7 -s 16 -M 0,0,1,4,7,10,13 -D 5 -fz -la -cap1 2 -cap 2:5 -cap 3:8 -split 6 -print 2
+B2b7 40 8 t14_z2 direct -n 7 -s 16 -M 0,0,1,4,7,10,13 -D 5 -fz -la -cap1 2 -cap 2:5 -cap 3:8 -split 6 -print 2
+B2b7 40 9 t14_z2 direct -n 7 -s 16 -M 0,0,1,4,7,10,13 -D 5 -fz -la -cap1 2 -cap 2:5 -cap 3:8 -split 6 -print 2
+B2b7 40 10 t14_z2 direct -n 7 -s 16 -M 0,0,1,4,7,10,13 -D 5 -fz -la -cap1 2 -cap 2:5 -cap 3:8 -split 6 -print 2
+B2b7 40 11 t14_z2 direct -n 7 -s 16 -M 0,0,1,4,7,10,13 -D 5 -fz -la -cap1 2 -cap 2:5 -cap 3:8 -split 6 -print 2
+B2b7 40 12 t14_z2 direct -n 7 -s 16 -M 0,0,1,4,7,10,13 -D 5 -fz -la -cap1 2 -cap 2:5 -cap 3:8 -split 6 -print 2
+B2b7 40 13 t14_z2 direct -n 7 -s 16 -M 0,0,1,4,7,10,13 -D 5 -fz -la -cap1 2 -cap 2:5 -cap 3:8 -split 6 -print 2
+B2b7 40 14 t14_z2 direct -n 7 -s 16 -M 0,0,1,4,7,10,13 -D 5 -fz -la -cap1 2 -cap 2:5 -cap 3:8 -split 6 -print 2
+B2b7 40 15 t14_z2 direct -n 7 -s 16 -M 0,0,1,4,7,10,13 -D 5 -fz -la -cap1 2 -cap 2:5 -cap 3:8 -split 6 -print 2
+B2b7 40 16 t14_z2 direct -n 7 -s 16 -M 0,0,1,4,7,10,13 -D 5 -fz -la -cap1 2 -cap 2:5 -cap 3:8 -split 6 -print 2
+B2b7 40 17 t14_z2 direct -n 7 -s 16 -M 0,0,1,4,7,10,13 -D 5 -fz -la -cap1 2 -cap 2:5 -cap 3:8 -split 6 -print 2
+B2b7 40 18 t14_z2 direct -n 7 -s 16 -M 0,0,1,4,7,10,13 -D 5 -fz -la -cap1 2 -cap 2:5 -cap 3:8 -split 6 -print 2
+B2b7 40 19 t14_z2 direct -n 7 -s 16 -M 0,0,1,4,7,10,13 -D 5 -fz -la -cap1 2 -cap 2:5 -cap 3:8 -split 6 -print 2
+B2b7 40 20 t14_z2 direct -n 7 -s 16 -M 0,0,1,4,7,10,13 -D 5 -fz -la -cap1 2 -cap 2:5 -cap 3:8 -split 6 -print 2
+B2b7 40 21 t14_z2 direct -n 7 -s 16 -M 0,0,1,4,7,10,13 -D 5 -fz -la -cap1 2 -cap 2:5 -cap 3:8 -split 6 -print 2
+B2b7 40 22 t14_z2 direct -n 7 -s 16 -M 0,0,1,4,7,10,13 -D 5 -fz -la -cap1 2 -cap 2:5 -cap 3:8 -split 6 -print 2
+B2b7 40 23 t14_z2 direct -n 7 -s 16 -M 0,0,1,4,7,10,13 -D 5 -fz -la -cap1 2 -cap 2:5 -cap 3:8 -split 6 -print 2
+B2b7 40 24 t14_z2 direct -n 7 -s 16 -M 0,0,1,4,7,10,13 -D 5 -fz -la -cap1 2 -cap 2:5 -cap 3:8 -split 6 -print 2
+B2b7 40 25 t14_z2 direct -n 7 -s 16 -M 0,0,1,4,7,10,13 -D 5 -fz -la -cap1 2 -cap 2:5 -cap 3:8 -split 6 -print 2
+B2b7 40 26 t14_z2 direct -n 7 -s 16 -M 0,0,1,4,7,10,13 -D 5 -fz -la -cap1 2 -cap 2:5 -cap 3:8 -split 6 -print 2
+B2b7 40 27 t14_z2 direct -n 7 -s 16 -M 0,0,1,4,7,10,13 -D 5 -fz -la -cap1 2 -cap 2:5 -cap 3:8 -split 6 -print 2
+B2b7 40 28 t14_z2 direct -n 7 -s 16 -M 0,0,1,4,7,10,13 -D 5 -fz -la -cap1 2 -cap 2:5 -cap 3:8 -split 6 -print 2
+B2b7 40 29 t14_z2 direct -n 7 -s 16 -M 0,0,1,4,7,10,13 -D 5 -fz -la -cap1 2 -cap 2:5 -cap 3:8 -split 6 -print 2
+B2b7 40 30 t14_z2 direct -n 7 -s 16 -M 0,0,1,4,7,10,13 -D 5 -fz -la -cap1 2 -cap 2:5 -cap 3:8 -split 6 -print 2
+B2b7 40 31 t14_z2 direct -n 7 -s 16 -M 0,0,1,4,7,10,13 -D 5 -fz -la -cap1 2 -cap 2:5 -cap 3:8 -split 6 -print 2
+B2b7 40 32 t14_z2 direct -n 7 -s 16 -M 0,0,1,4,7,10,13 -D 5 -fz -la -cap1 2 -cap 2:5 -cap 3:8 -split 6 -print 2
+B2b7 40 33 t14_z2 direct -n 7 -s 16 -M 0,0,1,4,7,10,13 -D 5 -fz -la -cap1 2 -cap 2:5 -cap 3:8 -split 6 -print 2
+B2b7 40 34 t14_z2 direct -n 7 -s 16 -M 0,0,1,4,7,10,13 -D 5 -fz -la -cap1 2 -cap 2:5 -cap 3:8 -split 6 -print 2
+B2b7 40 35 t14_z2 direct -n 7 -s 16 -M 0,0,1,4,7,10,13 -D 5 -fz -la -cap1 2 -cap 2:5 -cap 3:8 -split 6 -print 2
+B2b7 40 36 t14_z2 direct -n 7 -s 16 -M 0,0,1,4,7,10,13 -D 5 -fz -la -cap1 2 -cap 2:5 -cap 3:8 -split 6 -print 2
+B2b7 40 37 t14_z2 direct -n 7 -s 16 -M 0,0,1,4,7,10,13 -D 5 -fz -la -cap1 2 -cap 2:5 -cap 3:8 -split 6 -print 2
+B2b7 40 38 t14_z2 direct -n 7 -s 16 -M 0,0,1,4,7,10,13 -D 5 -fz -la -cap1 2 -cap 2:5 -cap 3:8 -split 6 -print 2
+B2b7 40 39 t14_z2 direct -n 7 -s 16 -M 0,0,1,4,7,10,13 -D 5 -fz -la -cap1 2 -cap 2:5 -cap 3:8 -split 6 -print 2
+B1_7 20 0 t14_z2 lift -t 2 -n 7 -s 16 -c 6 -M 0,0,1,4,7,10,13 -fz -la -cap1 2 -print 2 -base out/full5.canon
+B1_7 20 1 t14_z2 lift -t 2 -n 7 -s 16 -c 6 -M 0,0,1,4,7,10,13 -fz -la -cap1 2 -print 2 -base out/full5.canon
+B1_7 20 2 t14_z2 lift -t 2 -n 7 -s 16 -c 6 -M 0,0,1,4,7,10,13 -fz -la -cap1 2 -print 2 -base out/full5.canon
+B1_7 20 3 t14_z2 lift -t 2 -n 7 -s 16 -c 6 -M 0,0,1,4,7,10,13 -fz -la -cap1 2 -print 2 -base out/full5.canon
+B1_7 20 4 t14_z2 lift -t 2 -n 7 -s 16 -c 6 -M 0,0,1,4,7,10,13 -fz -la -cap1 2 -print 2 -base out/full5.canon
+B1_7 20 5 t14_z2 lift -t 2 -n 7 -s 16 -c 6 -M 0,0,1,4,7,10,13 -fz -la -cap1 2 -print 2 -base out/full5.canon
+B1_7 20 6 t14_z2 lift -t 2 -n 7 -s 16 -c 6 -M 0,0,1,4,7,10,13 -fz -la -cap1 2 -print 2 -base out/full5.canon
+B1_7 20 7 t14_z2 lift -t 2 -n 7 -s 16 -c 6 -M 0,0,1,4,7,10,13 -fz -la -cap1 2 -print 2 -base out/full5.canon
+B1_7 20 8 t14_z2 lift -t 2 -n 7 -s 16 -c 6 -M 0,0,1,4,7,10,13 -fz -la -cap1 2 -print 2 -base out/full5.canon
+B1_7 20 9 t14_z2 lift -t 2 -n 7 -s 16 -c 6 -M 0,0,1,4,7,10,13 -fz -la -cap1 2 -print 2 -base out/full5.canon
+B1_7 20 10 t14_z2 lift -t 2 -n 7 -s 16 -c 6 -M 0,0,1,4,7,10,13 -fz -la -cap1 2 -print 2 -base out/full5.canon
+B1_7 20 11 t14_z2 lift -t 2 -n 7 -s 16 -c 6 -M 0,0,1,4,7,10,13 -fz -la -cap1 2 -print 2 -base out/full5.canon
+B1_7 20 12 t14_z2 lift -t 2 -n 7 -s 16 -c 6 -M 0,0,1,4,7,10,13 -fz -la -cap1 2 -print 2 -base out/full5.canon
+B1_7 20 13 t14_z2 lift -t 2 -n 7 -s 16 -c 6 -M 0,0,1,4,7,10,13 -fz -la -cap1 2 -print 2 -base out/full5.canon
+B1_7 20 14 t14_z2 lift -t 2 -n 7 -s 16 -c 6 -M 0,0,1,4,7,10,13 -fz -la -cap1 2 -print 2 -base out/full5.canon
+B1_7 20 15 t14_z2 lift -t 2 -n 7 -s 16 -c 6 -M 0,0,1,4,7,10,13 -fz -la -cap1 2 -print 2 -base out/full5.canon
+B1_7 20 16 t14_z2 lift -t 2 -n 7 -s 16 -c 6 -M 0,0,1,4,7,10,13 -fz -la -cap1 2 -print 2 -base out/full5.canon
+B1_7 20 17 t14_z2 lift -t 2 -n 7 -s 16 -c 6 -M 0,0,1,4,7,10,13 -fz -la -cap1 2 -print 2 -base out/full5.canon
+B1_7 20 18 t14_z2 lift -t 2 -n 7 -s 16 -c 6 -M 0,0,1,4,7,10,13 -fz -la -cap1 2 -print 2 -base out/full5.canon
+B1_7 20 19 t14_z2 lift -t 2 -n 7 -s 16 -c 6 -M 0,0,1,4,7,10,13 -fz -la -cap1 2 -print 2 -base out/full5.canon
+B2a7 18 1 t14_z2 lift -t 3 -n 7 -s 16 -c 9 -M 0,0,1,4,7,10,13 -fz -la -cap1 2 -cap 2:5 -print 2 -base out/full4.canon
+B2a7 18 2 t14_z2 lift -t 3 -n 7 -s 16 -c 9 -M 0,0,1,4,7,10,13 -fz -la -cap1 2 -cap 2:5 -print 2 -base out/full4.canon
+B2a7 18 3 t14_z2 lift -t 3 -n 7 -s 16 -c 9 -M 0,0,1,4,7,10,13 -fz -la -cap1 2 -cap 2:5 -print 2 -base out/full4.canon
+B2a7 18 4 t14_z2 lift -t 3 -n 7 -s 16 -c 9 -M 0,0,1,4,7,10,13 -fz -la -cap1 2 -cap 2:5 -print 2 -base out/full4.canon
+B2a7 18 5 t14_z2 lift -t 3 -n 7 -s 16 -c 9 -M 0,0,1,4,7,10,13 -fz -la -cap1 2 -cap 2:5 -print 2 -base out/full4.canon
+B2a7 18 7 t14_z2 lift -t 3 -n 7 -s 16 -c 9 -M 0,0,1,4,7,10,13 -fz -la -cap1 2 -cap 2:5 -print 2 -base out/full4.canon
+B2a7 18 8 t14_z2 lift -t 3 -n 7 -s 16 -c 9 -M 0,0,1,4,7,10,13 -fz -la -cap1 2 -cap 2:5 -print 2 -base out/full4.canon
+B2a7 18 9 t14_z2 lift -t 3 -n 7 -s 16 -c 9 -M 0,0,1,4,7,10,13 -fz -la -cap1 2 -cap 2:5 -print 2 -base out/full4.canon
+B2a7 18 10 t14_z2 lift -t 3 -n 7 -s 16 -c 9 -M 0,0,1,4,7,10,13 -fz -la -cap1 2 -cap 2:5 -print 2 -base out/full4.canon
+B2a7 18 11 t14_z2 lift -t 3 -n 7 -s 16 -c 9 -M 0,0,1,4,7,10,13 -fz -la -cap1 2 -cap 2:5 -print 2 -base out/full4.canon
+B2a7 18 13 t14_z2 lift -t 3 -n 7 -s 16 -c 9 -M 0,0,1,4,7,10,13 -fz -la -cap1 2 -cap 2:5 -print 2 -base out/full4.canon
+B2a7 18 14 t14_z2 lift -t 3 -n 7 -s 16 -c 9 -M 0,0,1,4,7,10,13 -fz -la -cap1 2 -cap 2:5 -print 2 -base out/full4.canon
+B2a7 18 15 t14_z2 lift -t 3 -n 7 -s 16 -c 9 -M 0,0,1,4,7,10,13 -fz -la -cap1 2 -cap 2:5 -print 2 -base out/full4.canon
+B2a7 18 16 t14_z2 lift -t 3 -n 7 -s 16 -c 9 -M 0,0,1,4,7,10,13 -fz -la -cap1 2 -cap 2:5 -print 2 -base out/full4.canon
+B2a7 18 17 t14_z2 lift -t 3 -n 7 -s 16 -c 9 -M 0,0,1,4,7,10,13 -fz -la -cap1 2 -cap 2:5 -print 2 -base out/full4.canon
+L15_7 4 0 t14_z2 lift -n 7 -s 15 -c 2 -M 0,0,1,4,7,10,13 -fz -la -print 2 -base out/opt6.canon
+L15_7 4 1 t14_z2 lift -n 7 -s 15 -c 2 -M 0,0,1,4,7,10,13 -fz -la -print 2 -base out/opt6.canon
+L15_7 4 2 t14_z2 lift -n 7 -s 15 -c 2 -M 0,0,1,4,7,10,13 -fz -la -print 2 -base out/opt6.canon
+L15_7 4 3 t14_z2 lift -n 7 -s 15 -c 2 -M 0,0,1,4,7,10,13 -fz -la -print 2 -base out/opt6.canon
+c6B2a 1 0 t14_z1 lift -t 3 -n 6 -s 13 -c 9 -M 0,0,1,4,7,10 -fz -la -cap1 2 -cap 2:5 -print 0 -base out/full3.canon
+c6B2b 1 0 t14_z1 direct -n 6 -s 13 -M 0,0,1,4,7,10 -D 5 -fz -la -cap1 2 -cap 2:5 -cap 3:8 -print 0
+full6b 5 0 t14_z1 direct -n 6 -s 13 -M 0,0,1,4,7,10 -D 5 -fz -la -split 6 -print 0
+full6b 5 1 t14_z1 direct -n 6 -s 13 -M 0,0,1,4,7,10 -D 5 -fz -la -split 6 -print 0
+full6b 5 2 t14_z1 direct -n 6 -s 13 -M 0,0,1,4,7,10 -D 5 -fz -la -split 6 -print 0
+full6b 5 3 t14_z1 direct -n 6 -s 13 -M 0,0,1,4,7,10 -D 5 -fz -la -split 6 -print 0
+full6b 5 4 t14_z1 direct -n 6 -s 13 -M 0,0,1,4,7,10 -D 5 -fz -la -split 6 -print 0

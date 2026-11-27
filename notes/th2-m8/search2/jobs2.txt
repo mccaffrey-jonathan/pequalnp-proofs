@@ -1,0 +1,20 @@
+L18_8 10 0 t16_z4 lift -n 8 -s 18 -c 2 -M 0,0,1,4,7,10,13,16 -fz -la -print 5 -base out/opt7.canon
+L18_8 10 1 t16_z4 lift -n 8 -s 18 -c 2 -M 0,0,1,4,7,10,13,16 -fz -la -print 5 -base out/opt7.canon
+L18_8 10 2 t16_z4 lift -n 8 -s 18 -c 2 -M 0,0,1,4,7,10,13,16 -fz -la -print 5 -base out/opt7.canon
+L18_8 10 3 t16_z4 lift -n 8 -s 18 -c 2 -M 0,0,1,4,7,10,13,16 -fz -la -print 5 -base out/opt7.canon
+L18_8 10 4 t16_z4 lift -n 8 -s 18 -c 2 -M 0,0,1,4,7,10,13,16 -fz -la -print 5 -base out/opt7.canon
+L18_8 10 5 t16_z4 lift -n 8 -s 18 -c 2 -M 0,0,1,4,7,10,13,16 -fz -la -print 5 -base out/opt7.canon
+L18_8 10 6 t16_z4 lift -n 8 -s 18 -c 2 -M 0,0,1,4,7,10,13,16 -fz -la -print 5 -base out/opt7.canon
+L18_8 10 7 t16_z4 lift -n 8 -s 18 -c 2 -M 0,0,1,4,7,10,13,16 -fz -la -print 5 -base out/opt7.canon
+L18_8 10 8 t16_z4 lift -n 8 -s 18 -c 2 -M 0,0,1,4,7,10,13,16 -fz -la -print 5 -base out/opt7.canon
+L18_8 10 9 t16_z4 lift -n 8 -s 18 -c 2 -M 0,0,1,4,7,10,13,16 -fz -la -print 5 -base out/opt7.canon
+L19_8 10 0 t16_z4 lift -n 8 -s 19 -c 3 -M 0,0,1,4,7,10,13,16 -fz -la -print 3 -first -base out/opt7.canon
+L19_8 10 1 t16_z4 lift -n 8 -s 19 -c 3 -M 0,0,1,4,7,10,13,16 -fz -la -print 3 -first -base out/opt7.canon
+L19_8 10 2 t16_z4 lift -n 8 -s 19 -c 3 -M 0,0,1,4,7,10,13,16 -fz -la -print 3 -first -base out/opt7.canon
+L19_8 10 3 t16_z4 lift -n 8 -s 19 -c 3 -M 0,0,1,4,7,10,13,16 -fz -la -print 3 -first -base out/opt7.canon
+L19_8 10 4 t16_z4 lift -n 8 -s 19 -c 3 -M 0,0,1,4,7,10,13,16 -fz -la -print 3 -first -base out/opt7.canon
+L19_8 10 5 t16_z4 lift -n 8 -s 19 -c 3 -M 0,0,1,4,7,10,13,16 -fz -la -print 3 -first -base out/opt7.canon
+L19_8 10 6 t16_z4 lift -n 8 -s 19 -c 3 -M 0,0,1,4,7,10,13,16 -fz -la -print 3 -first -base out/opt7.canon
+L19_8 10 7 t16_z4 lift -n 8 -s 19 -c 3 -M 0,0,1,4,7,10,13,16 -fz -la -print 3 -first -base out/opt7.canon
+L19_8 10 8 t16_z4 lift -n 8 -s 19 -c 3 -M 0,0,1,4,7,10,13,16 -fz -la -print 3 -first -base out/opt7.canon
+L19_8 10 9 t16_z4 lift -n 8 -s 19 -c 3 -M 0,0,1,4,7,10,13,16 -fz -la -print 3 -first -base out/opt7.canon

@@ -24,7 +24,7 @@ Scope. `2 N + 1` holds uniformly in the order of the plane and is one gate over 
 for planes. It is below the level the project already has for other explicit families: `3 n + 1`
 for the crown (L-meta-18487) and about `5 n / 2` for L-meta-7147, L-meta-8177 and L-meta-17365.
 Planes are a different family from those. Only bounds above about `4 N` would become circuit
-lower bounds through the bridge (the window `[2 N, 4 N]` is Jukna's Research Problem 1.38), and
+lower bounds through the bridge, and
 `BridgeSharp.bridge_needs_more_than_2N` shows that no bound at the `2 N` level does.
 -/
 

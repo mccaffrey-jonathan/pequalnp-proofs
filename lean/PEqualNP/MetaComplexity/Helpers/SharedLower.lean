@@ -37,7 +37,7 @@ set no new level for any family. The project's merged bounds for explicit famili
 the crown has `repSize ≥ 3 n` (L-meta-18163, `n ≥ 5`) and `≥ 3 n + 1` (L-meta-18487, `n ≥ 7`),
 with an upper bound of `3 N + O(sqrt N)` (L-meta-18427), and other families reach about `5 n / 2`
 (L-meta-7147, L-meta-8177, L-meta-17365). Only bounds above about `4 N` would give circuit lower
-bounds through `BridgeSharp`; the window `[2 N, 4 N]` is Jukna's Research Problem 1.38.
+bounds through `BridgeSharp`.
 -/
 
 namespace PEqualNP.MetaComplexity.SharedLower

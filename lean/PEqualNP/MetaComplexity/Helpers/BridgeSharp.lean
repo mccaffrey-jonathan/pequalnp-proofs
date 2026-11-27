@@ -48,9 +48,9 @@ literal wires (`relabel_spec`).
 Scope. Nothing here is a lower bound: the theorems are upper bounds on representations. Read
 backwards, they say that only a representation lower bound above the two literal blocks, about
 `4 N + O(sqrt N)` for a balanced graph with `N` vertices a side, becomes a circuit lower bound
-for the adjacency function. The window `[2 N, 4 N]` is Jukna's Research Problem 1.38. The
-project's merged crown bound `3 n + 1` (L-meta-18487) already lies inside it; the `2 N + 1` of
-`PlaneLower` lies at its lower end.
+for the adjacency function. Bounds between `2 N` and `4 N` do not transfer: the project's merged
+crown bound `3 n + 1` (L-meta-18487) lies in that range, and the `2 N + 1` of `PlaneLower` at its
+lower end.
 -/
 
 namespace PEqualNP.MetaComplexity.BridgeSharp

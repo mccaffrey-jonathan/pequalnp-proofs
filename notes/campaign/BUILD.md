@@ -346,6 +346,16 @@ lake build PEqualNP.MetaComplexity.Helpers.ThresholdEightCor   # Built (13 s); a
 
 `#print axioms` at the end of each file covers its main theorems: `circuitEightLower`, `crown8_ge27`, `crown8_lower`, `crown8_upper`, `repSize_crown8`, `crown_lower_3n3`, `m8_eq`, `m9_lower`, `m9_eq`, `crown9_upper` and `repSize_crown9`. Every one uses only `propext`, `Classical.choice` and `Quot.sound`. Neither file has `sorry`, `admit`, `native_decide`, `ofReduceBool`, `implemented_by`, `extern` or `unsafe`.
 
+## Addendum, 28 Nov (later): ThresholdTen
+
+Built in `E:\pnp-collective\work\lean` at `579a57d4c`, as above, with ThresholdEight, ThresholdEightCor, CrownComposed and ThresholdTen at their repo paths. The import closure has 96 modules (the 95 above plus merged L-meta-18262, the same blob `0bf0afe` on this branch, at `579a57d4c` and on upstream main `f489e81`). Apart from CrownComposed, every blob is the same at `579a57d4c` and on this branch.
+
+```
+lake build PEqualNP.MetaComplexity.Helpers.ThresholdTen   # built L_meta_18262 (18 s) and ThresholdTen (133 s)
+```
+
+`#print axioms`: `circuitTenLower`, `crown10_ge34`, `crown10_lower`, `m10_eq` and `repSize_crown10` use `propext`, `Classical.choice` and `Quot.sound`; `crown10_upper` uses `propext` only. There is no `sorry`, `admit`, `native_decide`, `ofReduceBool`, `implemented_by`, `extern` or `unsafe`. Exact restatements of `circuitTenLower`, `crown10_ge34`, `repSize_crown10` and the upper half of `m10_eq` type-check outside the namespace.
+
 ## sha256
 
 The sha256 of every file in the package except this one, with paths relative to the repository root (INDEX.md is `notes/campaign/INDEX.md`). For each source-branch file, the git blob id (`git hash-object`) equals the blob on its branch. The files are UTF-8 with LF line endings.

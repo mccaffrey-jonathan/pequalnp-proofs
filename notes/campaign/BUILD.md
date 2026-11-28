@@ -356,6 +356,10 @@ lake build PEqualNP.MetaComplexity.Helpers.ThresholdTen   # built L_meta_18262 (
 
 `#print axioms`: `circuitTenLower`, `crown10_ge34`, `crown10_lower`, `m10_eq` and `repSize_crown10` use `propext`, `Classical.choice` and `Quot.sound`; `crown10_upper` uses `propext` only. There is no `sorry`, `admit`, `native_decide`, `ofReduceBool`, `implemented_by`, `extern` or `unsafe`. Exact restatements of `circuitTenLower`, `crown10_ge34`, `repSize_crown10` and the upper half of `m10_eq` type-check outside the namespace.
 
+## Addendum, 28 Nov (later still): ThresholdTenCor
+
+Same setup as the ThresholdTen addendum. `lake build PEqualNP.MetaComplexity.Helpers.ThresholdTenCor`: built (13 s). `crown_lower_3n4` and `m_lower_2n4` use `propext`, `Classical.choice` and `Quot.sound`.
+
 ## sha256
 
 The sha256 of every file in the package except this one, with paths relative to the repository root (INDEX.md is `notes/campaign/INDEX.md`). For each source-branch file, the git blob id (`git hash-object`) equals the blob on its branch. The files are UTF-8 with LF line endings.

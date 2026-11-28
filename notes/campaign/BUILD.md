@@ -330,6 +330,22 @@ PEqualNP.ProofComplexity.ResTwoPHP43.hl: [propext, Classical.choice, Quot.sound]
 PEqualNP.ProofComplexity.ResTwoPHP43: [propext, Classical.choice, Quot.sound]
 ```
 
+## Addendum, 28 Nov: ThresholdEight and ThresholdEightCor
+
+Built on 2026-11-28 in `E:\pnp-collective\work\lean` at `579a57d4c` (L-meta-50045, #53978), with `ThresholdEight.lean`, `ThresholdEightCor.lean` and this branch's `CrownComposed.lean` copied to their repo paths. Same Lean (4.36.0), Mathlib pin, `lakefile.toml`, `lake-manifest.json` and `lean-toolchain` as above (identical blobs). The transitive `PEqualNP` import closure of the two files has 95 modules. Apart from CrownComposed, which is not on main and was taken from this branch, every module has the same blob at `579a57d4c` and on this branch.
+
+```
+lake build PEqualNP.MetaComplexity.Helpers.ThresholdEight      # Built (23 s)
+lake build PEqualNP.MetaComplexity.Helpers.ThresholdEightCor   # Built (13 s); also rebuilt CrownComposed (14 s)
+```
+
+| Module | Result | Time | Messages from the package file |
+|---|---|---|---|
+| `…Helpers.ThresholdEight` | Built OK | 23 s | linter only: unused variables |
+| `…Helpers.ThresholdEightCor` | Built OK | 13 s | none |
+
+`#print axioms` at the end of each file covers its main theorems: `circuitEightLower`, `crown8_ge27`, `crown8_lower`, `crown8_upper`, `repSize_crown8`, `crown_lower_3n3`, `m8_eq`, `m9_lower`, `m9_eq`, `crown9_upper` and `repSize_crown9`. Every one uses only `propext`, `Classical.choice` and `Quot.sound`. Neither file has `sorry`, `admit`, `native_decide`, `ofReduceBool`, `implemented_by`, `extern` or `unsafe`.
+
 ## sha256
 
 The sha256 of every file in the package except this one, with paths relative to the repository root (INDEX.md is `notes/campaign/INDEX.md`). For each source-branch file, the git blob id (`git hash-object`) equals the blob on its branch. The files are UTF-8 with LF line endings.

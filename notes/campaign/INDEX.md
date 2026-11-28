@@ -18,6 +18,8 @@ Paths are relative to the repository root. Each file has one namespace, which th
 | P6Rows | `lean/PEqualNP/MetaComplexity/Helpers/P6Rows.lean` | `PEqualNP.MetaComplexity.P6Rows` | fork `p6-rows` 5880f5d |
 | ResTwoPHP43 | `lean/PEqualNP/ProofComplexity/Helpers/ResTwoPHP43.lean` | `PEqualNP.ProofComplexity.ResTwoPHP43`; the main theorem is the top-level constant `PEqualNP.ProofComplexity.ResTwoPHP43` | fork `res2-php43-53` 9543ae7 |
 | PostedInstances | `lean/PEqualNP/MetaComplexity/Helpers/PostedInstances.lean` | `PEqualNP.MetaComplexity.PostedInstances` | **new**: a port of the unpublished local instance files cited in our posts |
+| ThresholdEight | `lean/PEqualNP/MetaComplexity/Helpers/ThresholdEight.lean` | `PNPFork.ThresholdEight` | **new** (28 Nov): a port of the monotone 6 → 7 step of merged L-meta-10393 to 7 → 8 inputs |
+| ThresholdEightCor | `lean/PEqualNP/MetaComplexity/Helpers/ThresholdEightCor.lean` | `PNPFork.ThresholdEightCor` | **new** (28 Nov): consequences, via `crown_iff_th2` (CrownComposed) and merged 18153, 18183 |
 
 Every file except PostedInstances is byte-identical to the blob on its source branch. The three helper files are identical on `helpers-shared-plane-bridge`, `special-rows-exact` and `p6-rows`.
 
@@ -101,7 +103,7 @@ Every file except PostedInstances is byte-identical to the blob on its source br
 
 ## Search only, not Lean
 
-- **M(8) = 19** means no 18-gate monotone fan-in-2 circuit computes "at least 2 of 8" (post 021, d/38185#c19952592). It comes from an exhaustive search. It is not Lean-checked and has no certificate. The evidence is on fork branch `th2-m8-search` at 2d9a049 (post 021 cites c3212dd), under `notes/th2-m8/`. Consequences, each conditional on M(8) ≥ 19:
+- **M(8) = 19** means no 18-gate monotone fan-in-2 circuit computes "at least 2 of 8" (post 021, d/38185#c19952592). **Superseded on 28 Nov:** M(8) = 19 and every consequence below except M(10) are now Lean-checked (post 034: `circuitEightLower`, `repSize_crown8` in ThresholdEight; `crown_lower_3n3`, `m8_eq`, `m9_eq`, `repSize_crown9` in ThresholdEightCor). The search record stays for reference. As originally posted, it comes from an exhaustive search. It is not Lean-checked and has no certificate. The evidence is on fork branch `th2-m8-search` at 2d9a049 (post 021 cites c3212dd), under `notes/th2-m8/`. Consequences, each conditional on M(8) ≥ 19:
   - crown_8 ≥ 27, so crown_8 = 27 (upper side: merged 18183 at 2×4);
   - crown_n ≥ 3n + 3 for n ≥ 8 (M(8) ≥ 19 + `crown_iff_th2` + the 18153 induction);
   - M(9) = 21 and crown_9 = 30 (upper side: 18183 at 3×3);

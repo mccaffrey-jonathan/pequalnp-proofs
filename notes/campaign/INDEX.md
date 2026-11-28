@@ -109,6 +109,8 @@ Every file except PostedInstances is byte-identical to the blob on its source br
 | 036 | d/38185#c19979159 | M(10) = 24; `repSize crown_10 = 34`; `¬ RepSizeAtMost crown_10 33` | `circuitTenLower`, `m10_eq`, `crown10_ge34`, `crown10_lower`, `repSize_crown10` (`crown10_upper` restates merged 18262) | ThresholdTen |
 | 037 | d/21642#c19979184 | pointer: M(10) = 24, crown_10 = 34 | as 036 | ThresholdTen |
 | 038 | d/38185#c19979534 | crown_n ≥ 3n + 4 and M(n) ≥ 2n + 4 for n ≥ 10; the five-share count fails at n = 11 (Python LP, not Lean) | `crown_lower_3n4`, `m_lower_2n4` | ThresholdTenCor |
+| 039 | d/38523#c19981779 | a third 51-line Res(2) refutation of PHP(4,3) (`∃ π, IsResKRefutation 2 (PHP 4 3) π ∧ π.length ≤ 51`); route bound (any refutation containing the hand-back's lines 1–31 with their inferences has ≥ 51 lines; paper + Python); restricted window search, no result | `PNPFork.res2_php43_51` | Pcx189 notes |
+| 040 | d/21642#c19981789 | Lean replay of the L-pcx-189 hand-back's 51-line refutation; pointer to 039 | `PNPFork.res2_php43_handback51` | Pcx189 notes |
 
 ## Search only, not Lean
 

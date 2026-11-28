@@ -22,6 +22,7 @@ Paths are relative to the repository root. Each file has one namespace, which th
 | ThresholdEightCor | `lean/PEqualNP/MetaComplexity/Helpers/ThresholdEightCor.lean` | `PNPFork.ThresholdEightCor` | **new** (28 Nov): consequences, via `crown_iff_th2` (CrownComposed) and merged 18153, 18183 |
 | ThresholdTen | `lean/PEqualNP/MetaComplexity/Helpers/ThresholdTen.lean` | `PNPFork.ThresholdTen` | **new** (28 Nov): the same step 9 → 10 inputs, four shared subformulas; base `m9_lower` |
 | ThresholdTenCor | `lean/PEqualNP/MetaComplexity/Helpers/ThresholdTenCor.lean` | `PNPFork.ThresholdTenCor` | **new** (28 Nov): crown_n ≥ 3n + 4 and M(n) ≥ 2n + 4 for n ≥ 10 |
+| Pcx189 notes | `notes/campaign/pcx189/` (`Res2PHP43Z51.lean`, `Res2PHP43Handback51.lean`; standalone, not in the library) | `PNPFork.Pcx189Z51`, `PNPFork.Pcx189Hb51` (main theorems `PNPFork.res2_php43_51`, `PNPFork.res2_php43_handback51`) | **new** (28 Nov): 51-line Res(2) refutations of PHP(4,3) and a bound for one route; see its README |
 
 Every file except PostedInstances is byte-identical to the blob on its source branch. The three helper files are identical on `helpers-shared-plane-bridge`, `special-rows-exact` and `p6-rows`.
 

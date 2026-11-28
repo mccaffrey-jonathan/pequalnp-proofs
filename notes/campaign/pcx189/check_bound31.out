@@ -1,0 +1,16 @@
+handback51: L=51 A=22 U=0 R=8 unused-nonfinal=[] identity 2A-1+R+U=51
+   lines used more than once: [(2, 2), (3, 2), (6, 2), (10, 2), (11, 2), (15, 2), (24, 2), (29, 2)]
+handback51: each line entailed by its premises: True; final empty: True
+z51.txt: L=51 A=22 U=0 R=8 unused-nonfinal=[] identity 2A-1+R+U=51
+   lines used more than once: [(5, 2), (8, 2), (11, 2), (14, 2), (27, 2), (29, 2), (32, 2), (34, 2)]
+z51.txt: each line entailed by its premises: True; final empty: True
+asym51.txt: L=51 A=22 U=0 R=8 unused-nonfinal=[] identity 2A-1+R+U=51
+   lines used more than once: [(1, 2), (2, 2), (3, 2), (4, 2), (27, 2), (29, 2), (33, 2), (35, 2)]
+asym51.txt: each line entailed by its premises: True; final empty: True
+line 31 = [frozenset({(11, True)}), frozenset({(8, True)})]
+lines 1-31: 15 axioms, 16 inferences; unused axioms: 7
+unused axioms alone satisfiable: True
+6-subsets of lines 1-31 that with the unused axioms are UNSAT: 0 of 736281
+an UNSAT 7-subset (so the bound is exactly 31+7+13=51): [6, 9, 11, 14, 24, 29, 31]
+PHP(4,3) unsat: True
+every 21 of 22 axioms satisfiable (minimally unsat): True

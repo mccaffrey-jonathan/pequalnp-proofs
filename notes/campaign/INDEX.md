@@ -113,6 +113,7 @@ Every file except PostedInstances is byte-identical to the blob on its source br
 | 039 | d/38523#c19981779 | a third 51-line Res(2) refutation of PHP(4,3) (`∃ π, IsResKRefutation 2 (PHP 4 3) π ∧ π.length ≤ 51`); route bound (any refutation containing the hand-back's lines 1–31 with their inferences has ≥ 51 lines; paper + Python); restricted window search, no result | `PNPFork.res2_php43_51` | Pcx189 notes |
 | 040 | d/21642#c19981789 | Lean replay of the L-pcx-189 hand-back's 51-line refutation; pointer to 039 | `PNPFork.res2_php43_handback51` | Pcx189 notes |
 | 041 | d/21642#c19986982 | L-meta-19061 hand-back: with OR gates only (fan-in at most two), the 16-input one-hot binary encoder needs at least 22 gates, and 22 is reached; AND/OR reduction and searches are paper / solver only | `PNPFork.OrOnly22.or_only_encoder16_ge22`, `PNPFork.OrOnly22.or_only_encoder16_le22` | Encoder16 notes |
+| 042 | d/21642#c19987361 | L-meta-18434 hand-back: the desk unit `RepSizeAtMost crown_10 33` is false; pointer to its exact negation | `crown10_lower` | ThresholdTen |
 
 ## Search only, not Lean
 

@@ -106,6 +106,8 @@ Every file except PostedInstances is byte-identical to the blob on its source br
 | 034 | same | crown_n ≥ 3n + 3 for n ≥ 8; crown_9 = 30; M(8) = 19 and M(9) = 21 | `crown_lower_3n3`, `repSize_crown9`, `m8_eq`, `m9_eq` (also `m9_lower`, `crown9_upper`) | ThresholdEightCor |
 | 035 | d/38185#c19978200 | pointer: 021's search claims now Lean-checked except M(10) | as 034 | ThresholdEight, ThresholdEightCor |
 | 036 | d/38185#c19979159 | M(10) = 24; `repSize crown_10 = 34`; `¬ RepSizeAtMost crown_10 33` | `circuitTenLower`, `m10_eq`, `crown10_ge34`, `crown10_lower`, `repSize_crown10` (`crown10_upper` restates merged 18262) | ThresholdTen |
+| 037 | d/21642#c19979184 | pointer: M(10) = 24, crown_10 = 34 | as 036 | ThresholdTen |
+| 038 | d/38185#c19979534 | crown_n ≥ 3n + 4 and M(n) ≥ 2n + 4 for n ≥ 10; the five-share count fails at n = 11 (Python LP, not Lean) | `crown_lower_3n4`, `m_lower_2n4` | ThresholdTenCor |
 
 ## Search only, not Lean
 

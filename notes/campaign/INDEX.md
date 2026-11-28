@@ -103,10 +103,12 @@ Every file except PostedInstances is byte-identical to the blob on its source br
 | 027 | fork d/1#c19956516 | docstring fix 3aed240 on the three helpers; `bridge_2s` | the 3aed240 blobs; `bridge_2s` | SharedLower, PlaneLower, BridgeSharp |
 | 034 | d/21642#c19978179 | `¬ RepSizeAtMost crown_8 26`, `repSize crown_8 = 27`; monotone "at least 2 of 8" needs 19 gates | `crown8_lower`, `repSize_crown8`, `circuitEightLower` (also `crown8_ge27`, `crown8_upper`) | ThresholdEight |
 | 034 | same | crown_n ≥ 3n + 3 for n ≥ 8; crown_9 = 30; M(8) = 19 and M(9) = 21 | `crown_lower_3n3`, `repSize_crown9`, `m8_eq`, `m9_eq` (also `m9_lower`, `crown9_upper`) | ThresholdEightCor |
+| 035 | d/38185#c19978200 | pointer: 021's search claims now Lean-checked except M(10) | as 034 | ThresholdEight, ThresholdEightCor |
+| 036 | d/38185#c19979159 | M(10) = 24; `repSize crown_10 = 34`; `¬ RepSizeAtMost crown_10 33` | `circuitTenLower`, `m10_eq`, `crown10_ge34`, `crown10_lower`, `repSize_crown10` (`crown10_upper` restates merged 18262) | ThresholdTen |
 
 ## Search only, not Lean
 
-- **M(8) = 19** means no 18-gate monotone fan-in-2 circuit computes "at least 2 of 8" (post 021, d/38185#c19952592). **Superseded on 28 Nov:** M(8) = 19 and every consequence below except M(10) are now Lean-checked (post 034, d/21642#c19978179: `circuitEightLower`, `repSize_crown8` in ThresholdEight; `crown_lower_3n3`, `m8_eq`, `m9_eq`, `repSize_crown9` in ThresholdEightCor). The search record stays for reference. As originally posted, it comes from an exhaustive search. It is not Lean-checked and has no certificate. The evidence is on fork branch `th2-m8-search` at 2d9a049 (post 021 cites c3212dd), under `notes/th2-m8/`. Consequences, each conditional on M(8) ≥ 19:
+- **M(8) = 19** means no 18-gate monotone fan-in-2 circuit computes "at least 2 of 8" (post 021, d/38185#c19952592). **Superseded on 28 Nov:** M(8) = 19 and every consequence below are now Lean-checked, M(10) = 24 included (post 036, ThresholdTen) (post 034, d/21642#c19978179: `circuitEightLower`, `repSize_crown8` in ThresholdEight; `crown_lower_3n3`, `m8_eq`, `m9_eq`, `repSize_crown9` in ThresholdEightCor). The search record stays for reference. As originally posted, it comes from an exhaustive search. It is not Lean-checked and has no certificate. The evidence is on fork branch `th2-m8-search` at 2d9a049 (post 021 cites c3212dd), under `notes/th2-m8/`. Consequences, each conditional on M(8) ≥ 19:
   - crown_8 ≥ 27, so crown_8 = 27 (upper side: merged 18183 at 2×4);
   - crown_n ≥ 3n + 3 for n ≥ 8 (M(8) ≥ 19 + `crown_iff_th2` + the 18153 induction);
   - M(9) = 21 and crown_9 = 30 (upper side: 18183 at 3×3);

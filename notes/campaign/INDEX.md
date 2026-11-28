@@ -23,6 +23,7 @@ Paths are relative to the repository root. Each file has one namespace, which th
 | ThresholdTen | `lean/PEqualNP/MetaComplexity/Helpers/ThresholdTen.lean` | `PNPFork.ThresholdTen` | **new** (28 Nov): the same step 9 → 10 inputs, four shared subformulas; base `m9_lower` |
 | ThresholdTenCor | `lean/PEqualNP/MetaComplexity/Helpers/ThresholdTenCor.lean` | `PNPFork.ThresholdTenCor` | **new** (28 Nov): crown_n ≥ 3n + 4 and M(n) ≥ 2n + 4 for n ≥ 10 |
 | Pcx189 notes | `notes/campaign/pcx189/` (`Res2PHP43Z51.lean`, `Res2PHP43Handback51.lean`; standalone, not in the library) | `PNPFork.Pcx189Z51`, `PNPFork.Pcx189Hb51` (main theorems `PNPFork.res2_php43_51`, `PNPFork.res2_php43_handback51`) | **new** (28 Nov): 51-line Res(2) refutations of PHP(4,3) and a bound for one route; see its README |
+| Encoder16 notes | `notes/campaign/encoder16/` (`OrOnly22.lean`, `Encoder16Or22.lean`; standalone, not in the library; `OrOnly22.lean` imports merged `PEqualNP.Outside.L_meta_12408`) | `PNPFork.OrOnly22` (main theorems `PNPFork.OrOnly22.or_only_encoder16_ge22`, `PNPFork.OrOnly22.or_only_encoder16_le22`) | **new** (28 Nov): with OR gates only, the 16-input one-hot binary encoder needs exactly 22 gates (desk unit L-meta-19061 asked for 21 with AND/OR); see its README |
 
 Every file except PostedInstances is byte-identical to the blob on its source branch. The three helper files are identical on `helpers-shared-plane-bridge`, `special-rows-exact` and `p6-rows`.
 

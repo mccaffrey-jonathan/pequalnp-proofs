@@ -1,0 +1,55 @@
+# Binary encoder on 16 one-hot inputs (desk unit L-meta-19061)
+
+L-meta-19061 asks for an AND/OR circuit of fan-in at most two (`Monotone2`) with at most 21 gates that has,
+for each bit v < 4, a wire equal to bit v of the index on the 16 one-hot inputs. The desk holds 22 and
+merged L-meta-12408 shows that OR-only circuits on inputs 1..14 need at least 20. We did not find a
+21-gate circuit and handed the unit back. What we have:
+
+| File | What |
+|---|---|
+| `OrOnly22.lean` | **Lean:** with OR gates only (fan-in at most two), no circuit of at most 21 gates has the four bit wires (`PNPFork.OrOnly22.or_only_encoder16_ge22`). Uses merged L-meta-12408 and erase lemmas copied from merged L-meta-17539 |
+| `Encoder16Or22.lean` | **Lean:** a 22-gate OR-only circuit with the four bit wires (`PNPFork.OrOnly22.or_only_encoder16_le22`) |
+| `build_or22.log`, `build_le22.log` | output of `lake env lean` on each file (Lean 4.36.0, pinned Mathlib, upstream main eed2f396c): `#print axioms` lists only standard axioms (`propext`, `Classical.choice`, `Quot.sound` for the bound; `propext` for the circuit) |
+| `enc3.py`, `anneal.py` | the exact SAT search (PySAT: CaDiCaL, Glucose) and the annealing search on the 11-input core |
+
+So **with OR gates only, 22 is the least size**, and a 21-gate circuit, if there is one, must use AND gates.
+
+## The OR-only argument (as formalized in `OrOnly22.lean`)
+
+On the one-hot input e_p a wire is true or false; write S_w for the set of p where wire w is true. An OR
+gate's set is the union of its inputs' sets. Target v is B_v = {p : bit v of p is 1}; the four targets
+share only 15, and 0 is in none of them.
+
+- Some gate reads input 15 (otherwise every wire is false on e_15).
+- If two gates read input 15, each of them equals another wire (or is false) on the rows e_1..e_14.
+- If only one gate g reads input 15, then g's set lies inside the set of every wire other than input 15
+  that is true on e_15, in particular inside all four targets, so S_g = {15}. Then g is false on e_1..e_14.
+  No target equals {15}, so some gate reads g, and on e_1..e_14 it equals another wire (or is false).
+- Erasing those two gates and dropping inputs 0 and 15 gives a circuit for L-meta-12408's statement
+  (inputs 1..14) with at most 19 gates, which L-meta-12408 rules out.
+
+## A reduction for AND/OR circuits (paper, not Lean)
+
+The least size equals the least size for the **core**, the 11 inputs with at least two bits set
+(3, 5, 6, 7, 9, 10, 11, 12, 13, 14, 15, targets B_v minus 2^v), **plus 4**.
+
+- Take the inputs 1, 2, 4, 8 one at a time. Output v is true on e_{2^v} and false on e_0, so some
+  remaining gate reads input 2^v directly. On the rows still kept, that gate is a copy of another wire or
+  false, so it can be removed. That gives core ≤ full − 4.
+- In the other direction, OR-ing input 2^v onto core output v adds one gate (the core outputs are false
+  when all 11 inputs are false): full ≤ core + 4.
+
+So "at most 21" is the same as "at most 17" for the core. Input 0 is never needed either.
+
+## Searches (a weak lower bound, no 17-gate circuit)
+
+`enc3.py G SOLVER --core` asks for a core circuit of exactly G gates in which every gate is used, all wires
+are distinct, nonempty and not the full set, and consecutive gates that do not depend on each other are in
+lexicographic order of their inputs. A minimum circuit can be brought to this form.
+
+- G = 10 and 11: unsatisfiable (CaDiCaL, under a minute each). Fewer than 10 gates cannot connect the 11
+  inputs (any two targets share an input), so the core needs at least 12 and the unit at least 16 (solver
+  plus paper reduction, not Lean). G = 18: satisfiable in seconds; that circuit plus 4 gates is
+  `Encoder16Or22.lean`.
+- G = 12 to 17: no answer within the time limits (10 to 60 minutes per run; G = 17 also with Glucose).
+- `anneal.py` at 17 gates: 8 runs of 30 minutes; the best circuits missed one element of one target.

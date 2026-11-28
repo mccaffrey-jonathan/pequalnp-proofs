@@ -1,0 +1,4 @@
+# 2026-11-28 14:16 PST  cd lean && memguard.py 16 --time 1500 -- lake env lean OrOnly22.lean
+# Lean 4.36.0 (commit 611c117bf), pinned Mathlib, upstream main eed2f396c (with the L_meta_12408 olean built from it)
+# exit code 0; full output:
+'PNPFork.OrOnly22.or_only_encoder16_ge22' depends on axioms: [propext, Classical.choice, Quot.sound]

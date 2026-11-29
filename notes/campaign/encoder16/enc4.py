@@ -2,6 +2,8 @@
 # that input or empty, so a minimum circuit has none), and --cube A,B fixes gate 0 = OR(input A, input B) (core
 # indices 0..N-1). Gate 0 reads two inputs (it is first) and is not AND (AND of two inputs is empty), so the 55
 # cubes A<B cover every circuit: all cubes UNSAT at G <=> G UNSAT.
+# (The AND clause is implied by the distinct/nonempty constraints below; it is kept as a harmless explicit clause.)
+# The rest of this header is enc3.py's: with --core the instance is the 11-input core, not the full 16 inputs.
 # enc2.py G SOLVER [--plain] : exact synthesis for L-meta-19061 at EXACTLY G gates, with constraints that every
 # MINIMUM circuit can be brought to satisfy (so: some G <= 21 SAT  <=>  a circuit with <= 21 gates exists).
 # Model: on the one-hot input e_p every wire is 0/1; a wire is the set of p where it is 1. OR = union, AND =

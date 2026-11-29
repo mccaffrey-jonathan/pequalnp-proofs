@@ -10,7 +10,7 @@ merged L-meta-12408 shows that OR-only circuits on inputs 1..14 need at least 20
 | `OrOnly22.lean` | **Lean:** with OR gates only (fan-in at most two), no circuit of at most 21 gates has the four bit wires (`PNPFork.OrOnly22.or_only_encoder16_ge22`). Uses merged L-meta-12408 and erase lemmas copied from merged L-meta-17539 |
 | `Encoder16Or22.lean` | **Lean:** a 22-gate OR-only circuit with the four bit wires (`PNPFork.OrOnly22.or_only_encoder16_le22`) |
 | `build_or22.log`, `build_le22.log` | output of `lake env lean` on each file (Lean 4.36.0, pinned Mathlib, upstream main eed2f396c): `#print axioms` lists only standard axioms (`propext`, `Classical.choice`, `Quot.sound` for the bound; `propext` for the circuit) |
-| `enc4.py`, `core_runs/` | the faster exact search (see the update below) and its outputs for the 11-input core at G = 1 to 13 |
+| `enc4.py`, `core_runs/` | the split exact search (see the update below) and its outputs for the 11-input core at G = 1 to 13 |
 | `enc3.py`, `enck.py`, `anneal.py` | the exact SAT search (PySAT: CaDiCaL, Glucose; `enck.py` takes a bit count `--k=K`) and the annealing search on the 11-input core |
 
 So **with OR gates only, 22 is the least size**, and a 21-gate circuit, if there is one, must use AND gates.
@@ -44,9 +44,12 @@ So "at most 21" is the same as "at most 17" for the core. Input 0 is never neede
 
 ## Update (Sun 29 Nov): the core needs at least 14 gates, so the unit needs at least 18 (solver plus the reduction, not Lean)
 
-`enc4.py` is `enc3.py` with one more constraint. On one-hot rows, an AND gate that reads an input is a copy of that
-input or empty, so a minimum circuit has none. It follows that the first gate is an OR of two inputs.
-`--cube=A,B` fixes it to OR(A, B), and the 55 pairs A < B of the 11 core inputs cover every circuit.
+`enc4.py` is `enc3.py` with a split on the first gate. On one-hot rows, an AND gate that reads an input is a copy of
+that input or empty, so a minimum circuit has none. This already follows from the other constraints; `enc4.py` adds it
+as a clause, and it gave no measurable speed-up. So the first gate is an OR of two inputs. `--cube=A,B` fixes it to
+OR(A, B), and the 55 pairs A < B cover every circuit. A and B are positions 0 to 10 in the core list
+3, 5, 6, 7, 9, 10, 11, 12, 13, 14, 15, so `c_0_1` is OR(x3, x5). Running the 55 cases in parallel is what made
+G = 12 and 13 feasible. Each result comes from one SAT solver (CaDiCaL via PySAT) with no proof certificate.
 
 - G = 1 to 11: unsatisfiable, at most 21 s each (`core_runs/core_G1-11.log`).
 - G = 12: unsatisfiable in all 55 cubes, 1.4 CPU-hours in all, at most 140 s each (`core_runs/core_G12_cubes.log`).
@@ -54,7 +57,8 @@ input or empty, so a minimum circuit has none. It follows that the first gate is
 
 So the core needs at least 14 gates. By the reduction above (4 more gates), every `Monotone2` circuit with the four
 bit wires on the 16 one-hot inputs has at least 18 gates. The bound in the section below was 16. The least known
-circuit has 22 gates, so 18 to 21 stay open; G = 14 would cost roughly 20 times the CPU time of G = 13.
+circuit has 22 gates, so 18 to 21 stay open. G = 14 would cost roughly 20 times the CPU time of G = 13, since 13 took
+about 18 times as long as 12.
 
 ## Searches (a weak lower bound, no 17-gate circuit)
 
@@ -80,6 +84,6 @@ this gives **T(k) = 2^(k+1) − 2k − 2**: 0, 2, 8, 22, 52, 114 for k = 1..6. A
 - k = 2: 2 gates, clearly the least (each bit is an OR of two inputs).
 - k = 3: the same core reduction and `enck.py` (`--k=3`) give 8 for AND/OR circuits too (core 3, 5, 6, 7:
   3 and 4 gates UNSAT, 5 SAT; fewer than 3 cannot connect the 4 inputs).
-- k = 4: 22 is exact for OR gates only (Lean, above); with AND gates the least size is between 16 and 22.
+- k = 4: 22 is exact for OR gates only (Lean, above); with AND gates the least size is between 18 and 22 (see the update above).
 - Merged L-meta-25446 shows that a Monotone2 circuit with both bit v and its complement as wires, for every
   v, has at least 2^(k+1) − 2k gates; that is 2 more than T(k).

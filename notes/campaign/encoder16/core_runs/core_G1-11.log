@@ -1,0 +1,11 @@
+UNSAT G=1 cube=None solver=cadical plain=False vars=322 clauses=1123 time=0.0s
+UNSAT G=2 cube=None solver=cadical plain=False vars=538 clauses=2870 time=0.0s
+UNSAT G=3 cube=None solver=cadical plain=False vars=777 clauses=4913 time=0.0s
+UNSAT G=4 cube=None solver=cadical plain=False vars=1027 clauses=7273 time=0.0s
+UNSAT G=5 cube=None solver=cadical plain=False vars=1292 clauses=9994 time=0.0s
+UNSAT G=6 cube=None solver=cadical plain=False vars=1572 clauses=13119 time=0.0s
+UNSAT G=7 cube=None solver=cadical plain=False vars=1867 clauses=16694 time=0.1s
+UNSAT G=8 cube=None solver=cadical plain=False vars=2177 clauses=20768 time=0.6s
+UNSAT G=9 cube=None solver=cadical plain=False vars=2502 clauses=25393 time=1.5s
+UNSAT G=10 cube=None solver=cadical plain=False vars=2842 clauses=30624 time=13.0s
+UNSAT G=11 cube=None solver=cadical plain=False vars=3197 clauses=36519 time=20.6s

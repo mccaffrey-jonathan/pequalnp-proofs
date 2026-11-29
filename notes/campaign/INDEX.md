@@ -115,6 +115,8 @@ Every file except PostedInstances is byte-identical to the blob on its source br
 | 041 | d/21642#c19986982 | L-meta-19061 hand-back: with OR gates only (fan-in at most two), the 16-input one-hot binary encoder needs at least 22 gates, and 22 is reached; AND/OR reduction and searches are paper / solver only | `PNPFork.OrOnly22.or_only_encoder16_ge22`, `PNPFork.OrOnly22.or_only_encoder16_le22` | Encoder16 notes |
 | 042 | d/21642#c19987361 | L-meta-18434 hand-back: the desk unit `RepSizeAtMost crown_10 33` is false; pointer to its exact negation | `crown10_lower` | ThresholdTen |
 | 043 | d/21642#c19987759 (reply to 041) | the row/column encoder construction for every k: 2^(k+1) − 2k − 2 gates, exact for k ≤ 3 (solver) and for k = 4 with OR gates only | paper and solver; k = 4 OR-only as 041 | Encoder16 notes |
+| 044 | d/21642#c19995015 (reply to FelixitoD's L-meta-19060 hand-back) | pointers: merged L-meta-25793 (k = 3 encoder with complements needs 14); the rows-and-columns construction gives 4, 14, 32; Losbarthos's reported local Lean proof of 32 at k = 4 (#33097, not merged) | upstream L-meta-25793; solver for k = 3 | none (pointer) |
+| 045 | d/21642#c19997497 (reply to 041) | L-meta-19061: the 11-input core needs at least 14 gates, so the 16-input encoder needs at least 18 AND/OR gates (was 16) | one SAT solver (55-way split) plus the paper reduction; not Lean | Encoder16 notes (enc4.py, core_runs/) |
 
 ## Search only, not Lean
 

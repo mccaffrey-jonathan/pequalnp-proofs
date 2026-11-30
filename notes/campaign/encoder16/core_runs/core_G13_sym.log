@@ -1,0 +1,7 @@
+s_0,1: UNSAT G=13 cube=sym0,1 solver=cadical plain=False vars=3952 clauses=49891 time=3157.4s
+s_0,10: UNSAT G=13 cube=sym0,10 solver=cadical plain=False vars=3952 clauses=49891 time=4214.1s
+s_0,3: UNSAT G=13 cube=sym0,3 solver=cadical plain=False vars=3952 clauses=49891 time=5458.1s
+s_0,7: UNSAT G=13 cube=sym0,7 solver=cadical plain=False vars=3952 clauses=49891 time=838.7s
+s_0,8: UNSAT G=13 cube=sym0,8 solver=cadical plain=False vars=3952 clauses=49891 time=3733.4s
+s_3,10: UNSAT G=13 cube=sym3,10 solver=cadical plain=False vars=3952 clauses=49891 time=3212.8s
+s_3,6: UNSAT G=13 cube=sym3,6 solver=cadical plain=False vars=3952 clauses=49891 time=3521.7s

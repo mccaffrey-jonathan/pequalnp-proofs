@@ -1,0 +1,6 @@
+s_0_10__1_8_cadical: UNSAT G=14 cube=sym0,10/g1=1,8 solver=cadical plain=False vars=4352 clauses=58159 time=7113.8s
+s_0_3__1_8_cadical: UNSAT G=14 cube=sym0,3/g1=1,8 solver=cadical plain=False vars=4352 clauses=58159 time=8289.9s
+s_3_6__0_11_cadical: UNSAT G=14 cube=sym3,6/g1=0,11 solver=cadical plain=False vars=4352 clauses=58159 time=7632.8s
+s_0_10__1_8_cadical195: UNSAT G=14 cube=sym0,10/g1=1,8 solver=cadical195 plain=False vars=4352 clauses=58159 time=9630.2s
+s_0_3__1_8_cadical195: no result (stopped once the other solver had answered)
+s_3_6__0_11_cadical195: no result (stopped once the other solver had answered)

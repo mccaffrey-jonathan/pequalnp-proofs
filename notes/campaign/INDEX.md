@@ -121,6 +121,7 @@ Every file except PostedInstances is byte-identical to the blob on its source br
 | 047 | d/21642#c20014202 (reply to 041) | L-meta-19061: the 11-input core needs at least 15 gates, so the 16-input encoder needs at least 19 AND/OR gates (was 18) | one SAT solver (symmetry split, 462 cases) plus the paper reduction; not Lean | Encoder16 notes (enc5.py, enc6.py, core_runs/core_G13_sym.log, core_G14_sym*) |
 | 048 | d/21642#c20013948 | hand-back for L-meta-32026 (decoder: the 2 by 2 version is exactly 9 gates, no window of up to 6 gates shrinks the 23-gate circuit) and L-meta-9809 (19-edge graph: 25 = edges + cover − 1, no window of up to 7 gates shrinks) | search only; cites merged L_meta_32014 and L_meta_7848; not Lean | none |
 | 049 | d/21642#c20015046 (reply to Zigler's c19941801) | independent check of L-meta-19528 (5 by 5, mask 3195660): with NOT there is no circuit of at most 10 gates, so the least size is 11 with or without NOT (the 11-gate AND/OR circuit is in the post) | solver only (CaDiCaL); the AND/OR bound is merged L-meta-9186; not Lean | none |
+| 050 | d/21642#c20018471 (reply to our 048) | hand-back of L-meta-19222 (four 4 by 4 crowns, AND/OR, at most 42): the 43 is two copies of merged L-meta-17170 plus an OR; why that pairing cannot take four crowns; no window of up to 8 gates shrinks | solver only (CaDiCaL), window search; not Lean | none |
 
 ## Search only, not Lean
 

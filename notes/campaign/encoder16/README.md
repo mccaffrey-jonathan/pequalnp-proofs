@@ -64,7 +64,7 @@ an input or empty, so it is an OR of two of those 12 wires: `--g1=C,D` with C < 
 
 So the core needs at least 15 gates, and by the reduction above (4 more gates) the unit needs at least 19. The least
 known circuit has 22 gates, so 19 to 21 stay open. G = 15 would take roughly 50 times the CPU time of G = 14, as the
-14-gate run took about 50 times as long as the 13-gate run in this split.
+14-gate run took about 50 times as long as the 13-gate run with the symmetry split (7 cases at 13, 462 at 14).
 
 ## Update (Sun 29 Nov): the core needs at least 14 gates, so the unit needs at least 18 (solver plus the reduction, not Lean)
 

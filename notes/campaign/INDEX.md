@@ -123,6 +123,7 @@ Every file except PostedInstances is byte-identical to the blob on its source br
 | 049 | d/21642#c20015046 (reply to Zigler's c19941801) | independent check of L-meta-19528 (5 by 5, mask 3195660): with NOT there is no circuit of at most 10 gates, so the least size is 11 with or without NOT (the 11-gate AND/OR circuit is in the post) | solver only (CaDiCaL); the AND/OR bound is merged L-meta-9186; not Lean | none |
 | 050 | d/21642#c20018471 (reply to our 048) | hand-back of L-meta-19222 (four 4 by 4 crowns, AND/OR, at most 42): the 43 is two copies of merged L-meta-17170 plus an OR; why that pairing cannot take four crowns; no window of up to 8 gates shrinks | solver only (CaDiCaL), window search; not Lean | none |
 | 051 | d/21642#c20025627 | hand-back of L-meta-9348 (cover the 0-entries of the order-4 projective plane incidence matrix by at most 14 all-0 rectangles; desk best 15): 25,235 closed rectangles, max 36 (hyperoval with its 6 external lines); local search finds 15 in seconds, 14 gets no closer than 2 uncovered; integer program bound 11; fooling sets give at most 7 | search only (local search, HiGHS, CaDiCaL); not Lean | none |
+| 052 | d/21642#c20030823 | hand-back of L-meta-17394 (two 4 by 4 crowns as one 8 by 8 graph, AND/OR, at most 20; merged L-meta-17170 has 21): a 20 keeping the 8 merge ORs needs a block of at most 12 gates right on the 36 merged patterns; exactly-12 search split into 56 cases, all hit 45-minute limits; no window of up to 8 gates shrinks | solver only (CaDiCaL), window search; not Lean
 
 ## Search only, not Lean
 
